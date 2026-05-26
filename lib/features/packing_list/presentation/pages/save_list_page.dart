@@ -70,7 +70,8 @@ class _SaveListPageState extends ConsumerState<SaveListPage> {
 
       if (!mounted) return;
       context.go(AppRoutes.packingMode);
-    } catch (_) {
+    } catch (e) {
+      debugPrint('Error saving trip or template: $e');
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(content: Text('Ошибка сохранения. Проверьте сеть и попробуйте снова.')),

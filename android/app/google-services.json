@@ -1,63 +1,49 @@
 {
   "project_info": {
-    "project_number": "184764981727",
-    "project_id": "packmate-e924f",
-    "storage_bucket": "packmate-e924f.firebasestorage.app"
+    "project_number": "454319793427",
+    "project_id": "packmate-8f6f3",
+    "storage_bucket": "packmate-8f6f3.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:184764981727:android:5b7146164d2c5cb39aa46a",
-        "android_client_info": {
-          "package_name": "com.example.packmate"
-        }
-      },
-      "oauth_client": [
-        {
-          "client_id": "184764981727-0mp0k2rfbgr7tm70cjfb54uhk5o1rt7t.apps.googleusercontent.com",
-          "client_type": 3
-        }
-      ],
-      "api_key": [
-        {
-          "current_key": "AIzaSyCVQOtZ2QWg56C1zyNjASnJoX41VTIiCq4"
-        }
-      ],
-      "services": {
-        "appinvite_service": {
-          "other_platform_oauth_client": [
-            {
-              "client_id": "184764981727-0mp0k2rfbgr7tm70cjfb54uhk5o1rt7t.apps.googleusercontent.com",
-              "client_type": 3
-            }
-          ]
-        }
-      }
-    },
-    {
-      "client_info": {
-        "mobilesdk_app_id": "1:184764981727:android:2646070395aeac079aa46a",
+        "mobilesdk_app_id": "1:454319793427:android:cbe70b99a78f153fc9e6e6",
         "android_client_info": {
           "package_name": "com.packmate.packmate"
         }
       },
       "oauth_client": [
         {
-          "client_id": "184764981727-0mp0k2rfbgr7tm70cjfb54uhk5o1rt7t.apps.googleusercontent.com",
+          "client_id": "454319793427-ls4l5in44jkq6q7in7gcfsd5tpi8i2r3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.packmate.packmate",
+            "certificate_hash": "2e17d1e927f6a48e5ec2d7a21dd6e4ea53746f81"
+          }
+        },
+        {
+          "client_id": "454319793427-4t3gus278klbg62vm68uj9tfglhtn8al.apps.googleusercontent.com",
           "client_type": 3
         }
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyCVQOtZ2QWg56C1zyNjASnJoX41VTIiCq4"
+          "current_key": "AIzaSyCYV32vUT3P1mJd6OBitafznPsn35Ad1bY"
         }
       ],
       "services": {
         "appinvite_service": {
           "other_platform_oauth_client": [
             {
-              "client_id": "184764981727-0mp0k2rfbgr7tm70cjfb54uhk5o1rt7t.apps.googleusercontent.com",
+              "client_id": "454319793427-4t3gus278klbg62vm68uj9tfglhtn8al.apps.googleusercontent.com",
               "client_type": 3
+            },
+            {
+              "client_id": "454319793427-tg644c26a5p708kmvfl974v7g7a9nttg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.packmate.packmate"
+              }
             }
           ]
         }

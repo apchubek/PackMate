@@ -1,0 +1,26 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Checks if the user is logged into the application
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    // Checks if the request sender's UID matches the target user ID
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // Rules for user profiles
+    match /users/{userId} {
+      allow read, write: if isOwner(userId);
+      
+      // Rules for all user-owned nested subcollections (trips, categories, items, templates, packs)
+      match /{document=**} {
+        allow read, write: if isOwner(userId);
+      }
+    }
+  }
+}
