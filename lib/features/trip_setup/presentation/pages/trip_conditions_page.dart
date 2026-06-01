@@ -520,7 +520,7 @@ class _TripConditionsPageState extends ConsumerState<TripConditionsPage> {
                   decoration: BoxDecoration(
                     color: _bgColor,
                     borderRadius: BorderRadius.circular(16),
-                    border: Border.all(color: Colors.white24, style: BorderStyle.dashed),
+                    border: Border.all(color: Colors.white24),
                   ),
                   child: const Row(
                     mainAxisAlignment: MainAxisAlignment.center,
